@@ -33,9 +33,13 @@ python -m venv venv_name
 ```
 ### 3. Activate Virtual Environment
 ```
+```
 Windows
+```
 venv_name\Scripts\activate
+```
 Mac/Linux
+```
 source venv_name/bin/activate
 ```
 ### 4. Install Dependencies
