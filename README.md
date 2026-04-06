@@ -1,18 +1,24 @@
-# Vehicle-Docs-V-System
+# Vehicle-Doc-V-System
 This is a Django-based web application for verifying vehicle documents efficiently and securely. This system allows users to upload, validate, and manage
 vehicle-related documents through a simple and responsive interface.
 
+---
+
 #### Features #####
-Vehicle document verification
-Upload and manage documents
-Secure backend handling
-Responsive UI using Bootstrap
+- Vehicle document verification
+- Upload and manage documents
+- Secure backend handling
+- Responsive UI using Bootstrap
+
+---
 
 #### Tech Stack ####
-**Backend: Django (Python)
-Database: SQLite
-Frontend: HTML, CSS, Bootstrap (with Django templates)
-Environment Management: virtual environment (venv)
+- **Backend:** Django (Python)
+- **Database:** SQLite
+- **Frontend:** HTML, CSS, Bootstrap (with Django templates)
+- **Environment Management:** virtual environment (venv)
+
+---
 
 #### Setup Instructions ####
 
