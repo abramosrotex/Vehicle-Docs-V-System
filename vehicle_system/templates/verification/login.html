@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+
+{% block title %}Login - Vehicle Verification{% endblock %}
+
+{% block content %}
+<div class="auth-container">
+    <div class="logo-section">
+        <i class="bi bi-shield-check"></i>
+        <h2>Vehicle Verify NG</h2>
+        <p class="text-muted">Secure Document Verification System</p>
+    </div>
+    
+    <form method="post">
+        {% csrf_token %}
+        <div class="mb-3">
+            <label class="form-label">Username</label>
+            {{ form.username }}
+            {% if form.username.errors %}
+                <div class="text-danger small">{{ form.username.errors }}</div>
+            {% endif %}
+        </div>
+        
+        <div class="mb-3">
+            <label class="form-label">Password</label>
+            {{ form.password }}
+            {% if form.password.errors %}
+                <div class="text-danger small">{{ form.password.errors }}</div>
+            {% endif %}
+        </div>
+        
+        <button type="submit" class="btn btn-primary w-100 mb-3">
+            <i class="bi bi-box-arrow-in-right"></i> Login
+        </button>
+        
+        <div class="text-center">
+            <p class="text-muted">Don't have an account? 
+                <a href="{% url 'signup' %}" class="text-decoration-none fw-bold">Sign Up</a>
+            </p>
+        </div>
+    </form>
+</div>
+{% endblock %}
+
