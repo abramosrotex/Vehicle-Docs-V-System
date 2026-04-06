@@ -32,8 +32,6 @@ cd vehicle-verification
 python -m venv venv_name
 ```
 ### 3. Activate Virtual Environment
-```
-```
 Windows
 ```
 venv_name\Scripts\activate
